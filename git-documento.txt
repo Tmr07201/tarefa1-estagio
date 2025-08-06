@@ -1,0 +1,3 @@
+O que é o Git? Para que serve?
+
+É um Sistema para gerenciar versões. Também com que vários desenvolvedores trabalhem no mesmo projeto, acompanhando suas mudanças.
